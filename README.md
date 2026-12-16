@@ -94,6 +94,12 @@ lake exe test
 test suite; `scripts/check-c-allocations.sh` is an advisory trip wire for new
 allocation sites in `c/zlib_ffi.c` (see [SECURITY.md](SECURITY.md)).
 
+## Lean toolchain
+
+This repository tracks every Lean release candidate and stable release; the current
+version is in [`lean-toolchain`](lean-toolchain). It is kept current by an AI agent, see
+[kim-em/toolchain-bumps](https://github.com/kim-em/toolchain-bumps).
+
 ## License
 
 Apache 2.0. Test fixtures from other projects are used under their own
